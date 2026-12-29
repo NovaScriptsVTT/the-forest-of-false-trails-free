@@ -1,0 +1,47 @@
+{
+ "name": "The Forest of False Trails: GM guide",
+ "ownership": {
+  "default": 0
+ },
+ "pages": [
+  {
+   "name": "Start here",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 1000,
+   "text": {
+    "format": 1,
+    "content": "<p><strong>The answer is not in this journal.</strong> Foundry sends every journal entry to every player's computer, also when players cannot open it. So the one-page guide with the answer is a separate file: open <a href=\"https://github.com/Aneeqkhan29/the-forest-of-false-trails-free/blob/main/pack/GM-Guide.pdf\">GM-Guide.pdf</a>, or download the <em>other tabletops</em> ZIP from the <a href=\"https://github.com/Aneeqkhan29/the-forest-of-false-trails-free/releases/latest\">release page</a>. The clue cards are in the same place.</p>"
+   }
+  },
+  {
+   "name": "A debt at dusk",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 2000,
+   "text": {
+    "format": 1,
+    "content": "<p>Read aloud: <em>\"The seed in your pocket ticks like a beetle. Beyond the double oak, three lines of footprints bear the chipped heel of your own boot.\"</em></p>\n<p>A collector stole the seed from the shrine. The party got it back and must return it before nightfall. They come in from the south.</p>"
+   }
+  },
+  {
+   "name": "At the table",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 3000,
+   "text": {
+    "format": 1,
+    "content": "<ol>\n<li>Drop the heroes on the path south of the double oak.</li>\n<li>At the oak, describe the trails W, N and E. All three stone rings look alike.</li>\n<li>Three signs can be read: the <strong>broken branch</strong> beside the oak, the <strong>clay</strong> at the creek, and the <strong>carved seed</strong> between the trunks. Hand out the card for each sign that the party looks at. Never put a clue behind a roll.</li>\n<li>A wrong trail bends back to the oak. It costs one of two boxes of daylight and gives the next missing clue.</li>\n<li>After the second mistake it is dusk. Offer one last guided walk. Never trap the party in a loop.</li>\n</ol>\n<p><em>Not yet playtested with a live group.</em></p>"
+   }
+  }
+ ]
+}

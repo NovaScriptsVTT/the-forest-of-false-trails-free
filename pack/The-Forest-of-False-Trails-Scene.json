@@ -1,0 +1,532 @@
+{
+ "name": "The Forest of False Trails",
+ "width": 3200,
+ "height": 2400,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 100,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.22,
+  "color": "#000000",
+  "style": "solidLines",
+  "thickness": 1
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0.25,
+  "darknessLock": false,
+  "globalLight": {
+   "enabled": true
+  },
+  "cycle": true
+ },
+ "initial": {
+  "x": 1600,
+  "y": 1200,
+  "scale": 0.5
+ },
+ "levels": [
+  {
+   "_id": "8e1485a413a77229",
+   "name": "Map",
+   "elevation": {
+    "bottom": 0,
+    "top": null
+   },
+   "background": {
+    "src": "modules/the-forest-of-false-trails-free/maps/trails.webp",
+    "color": "#0c0d14"
+   }
+  }
+ ],
+ "initialLevel": "8e1485a413a77229",
+ "walls": [
+  {
+   "_id": "6ba15b38732a3fd7",
+   "c": [
+    1540,
+    1800,
+    1525,
+    1847
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "4853102ffe432fe1",
+   "c": [
+    1525,
+    1847,
+    1485,
+    1876
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "20ffb79b8d910fc1",
+   "c": [
+    1485,
+    1876,
+    1435,
+    1876
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "caf218018b36bd1e",
+   "c": [
+    1435,
+    1876,
+    1395,
+    1847
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "4f519050ef6ccab6",
+   "c": [
+    1395,
+    1847,
+    1380,
+    1800
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "5abd97096f5770af",
+   "c": [
+    1380,
+    1800,
+    1395,
+    1753
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "d5b528f9d93d31d6",
+   "c": [
+    1395,
+    1753,
+    1435,
+    1724
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "5e2ef85992d8a6f8",
+   "c": [
+    1435,
+    1724,
+    1485,
+    1724
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "345c1be4fbe7801f",
+   "c": [
+    1485,
+    1724,
+    1525,
+    1753
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "fcb0baf3bb69e806",
+   "c": [
+    1525,
+    1753,
+    1540,
+    1800
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "b9551ff96f266964",
+   "c": [
+    1820,
+    1800,
+    1805,
+    1847
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "ef4a3ec5cc84544c",
+   "c": [
+    1805,
+    1847,
+    1765,
+    1876
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "432078193b27bbbf",
+   "c": [
+    1765,
+    1876,
+    1715,
+    1876
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "b74883c9afe2e5c1",
+   "c": [
+    1715,
+    1876,
+    1675,
+    1847
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "a0a51a6f2510a673",
+   "c": [
+    1675,
+    1847,
+    1660,
+    1800
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "7e41dd1cfe14203f",
+   "c": [
+    1660,
+    1800,
+    1675,
+    1753
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "bca5e59ca939fa2f",
+   "c": [
+    1675,
+    1753,
+    1715,
+    1724
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "2ff4154983cf324f",
+   "c": [
+    1715,
+    1724,
+    1765,
+    1724
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "dd63997c9c68d58f",
+   "c": [
+    1765,
+    1724,
+    1805,
+    1753
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "324c9956c6ba5858",
+   "c": [
+    1805,
+    1753,
+    1820,
+    1800
+   ],
+   "move": 20,
+   "sight": 0,
+   "light": 0,
+   "sound": 0,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  }
+ ],
+ "lights": [
+  {
+   "_id": "0467c20e8dfb31dc",
+   "name": "Oak 1",
+   "x": 1460,
+   "y": 1800,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 15,
+    "bright": 5,
+    "color": "#82fff2",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "pulse",
+     "speed": 1,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "3b21b3c7db490886",
+   "name": "Oak 2",
+   "x": 1740,
+   "y": 1800,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 15,
+    "bright": 5,
+    "color": "#82fff2",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "pulse",
+     "speed": 1,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "35ab6d49752aaebb",
+   "name": "Stone ring 1",
+   "x": 600,
+   "y": 400,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 15,
+    "bright": 4.0,
+    "color": "#a8ffd9",
+    "alpha": 0.28,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "pulse",
+     "speed": 1,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "5f7d2d491a7bb100",
+   "name": "Stone ring 2",
+   "x": 1600,
+   "y": 400,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 15,
+    "bright": 4.0,
+    "color": "#a8ffd9",
+    "alpha": 0.28,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "pulse",
+     "speed": 1,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "bcc1908519f35590",
+   "name": "Stone ring 3",
+   "x": 2500,
+   "y": 400,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 15,
+    "bright": 4.0,
+    "color": "#a8ffd9",
+    "alpha": 0.28,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "pulse",
+     "speed": 1,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  }
+ ],
+ "thumb": "modules/the-forest-of-false-trails-free/maps/thumb.webp",
+ "navigation": true,
+ "_stats": {
+  "coreVersion": "14.371"
+ }
+}
