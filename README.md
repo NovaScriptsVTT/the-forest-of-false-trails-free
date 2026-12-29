@@ -11,7 +11,7 @@ A free map and a complete mystery for one evening, for any fantasy game. The pla
 1. In Foundry, open Add-on Modules and click Install Module.
 2. Paste this manifest URL and click Install:
 
-   `https://github.com/Aneeqkhan29/the-forest-of-false-trails-free/releases/latest/download/module.json`
+   `https://github.com/NovaScriptsVTT/the-forest-of-false-trails-free/releases/latest/download/module.json`
 3. Open your world and enable **The Forest of False Trails (Free)** under Manage Modules.
 4. Open the Scenes tab and click **Add The Forest of False Trails**.
 
@@ -34,7 +34,7 @@ In Foundry, with tokens on the map:
 
 ## Other tabletops
 
-Download `The-Forest-of-False-Trails-other-tabletops` from the [latest release](https://github.com/Aneeqkhan29/the-forest-of-false-trails-free/releases/latest). It has the map with and without a grid (3200 × 2400 pixels), the guide, the clue cards, and a Foundry scene file for setting it up by hand.
+Download `The-Forest-of-False-Trails-other-tabletops` from the [latest release](https://github.com/NovaScriptsVTT/the-forest-of-false-trails-free/releases/latest). It has the map with and without a grid (3200 × 2400 pixels), the guide, the clue cards, and a Foundry scene file for setting it up by hand.
 
 ## The member edition
 
